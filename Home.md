@@ -7,5 +7,4 @@ Remix: https://www.printables.com/model/303944-automatic-filament-rewinder-runs-
 
 This wiki is still work in progress.
 
-* [Bill of Materials BOM](https://github.com/devilsinkpot/rewinder/wiki/Bill-of-Materials-BOM)
-* [Build instructions](https://github.com/devilsinkpot/rewinder/wiki/Build-instructions)
+…

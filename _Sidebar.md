@@ -1,17 +1,15 @@
 # 1. Introduction
 # 2. Bill of Materials BOM
-  - Motors + Drivers
-  - PSU
-  - Sourcing Links
-    - US
-    - EU
+2.1 Motors + Drivers  
+2.2 PSU  
+2.3 Sourcing Links  
 # 3. Printed Parts
-  - General Considerations
-  - Printing Advice
+3.1 General Considerations  
+3.2 Printing Advice  
 # 4. Assembly Guide
-  - Base
-  - Slider
-  - …
+4.1 Base  
+4.2 Slider. 
+4.3 …  
 # 5. Arduino + RAMPS
-  - Flashing Firmware
-  - 24V conversion
+5.1 Flashing Firmware  
+5.2 24V conversion  

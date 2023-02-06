@@ -8,8 +8,8 @@
 3.2 Printing Advice  
 # 4. Assembly Guide
 4.1 Base  
-4.2 Slider. 
-4.3 …  
+4.2 Slider  
+4.3 Wiring Diagram  
 # 5. Arduino + RAMPS
 5.1 Flashing Firmware  
 5.2 24V conversion  
